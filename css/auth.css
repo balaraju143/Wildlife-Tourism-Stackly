@@ -1072,3 +1072,77 @@ td{
     color:#0B3D2E;
     margin-bottom:8px;
 }
+
+
+
+
+
+@media(max-width:768px){
+
+    .content{
+        padding:12px;
+    }
+
+    .welcome h2{
+        font-size:18px;
+        line-height:1.4;
+    }
+
+    .dashboard-hero img{
+        height:180px;
+        object-fit:cover;
+    }
+
+    .hero-content{
+        left:15px;
+        bottom:15px;
+    }
+
+    .hero-content h2{
+        font-size:24px;
+    }
+
+    .hero-content p{
+        font-size:14px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+    }
+
+    .gallery img{
+        height:140px;
+    }
+
+    .timeline-item{
+        padding:15px;
+        font-size:14px;
+    }
+
+    .badge-section{
+        padding:20px 15px;
+    }
+
+    .badge-section h2{
+        font-size:28px;
+    }
+
+    .destination-grid{
+        grid-template-columns:1fr;
+    }
+
+    .destination-card img{
+        height:180px;
+    }
+
+    .journey-item{
+        gap:12px;
+    }
+
+    .journey-item span{
+        width:40px;
+        height:40px;
+        min-width:40px;
+    }
+}
