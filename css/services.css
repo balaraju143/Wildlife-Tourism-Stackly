@@ -250,6 +250,12 @@
         bottom: 30px;
     }
 
+    
+.badge-three{
+    bottom: 120px;
+    left: -28px;
+}
+
     .floating-badge{
         padding: 10px 16px;
         font-size: 13px;

@@ -214,6 +214,14 @@ body{
     width: 100%;
 }
 
+.nav-links a.active{
+    color: #FF7A00 !important;
+}
+
+.nav-links a.active::after{
+    width: 100%;
+}
+
 .login-btn{
     text-decoration: none;
 
@@ -1384,6 +1392,8 @@ section{
 }
 
 .blog-card{
+    display: flex;
+    flex-direction: column;
     background:#fff;
     border-radius:25px;
     overflow:hidden;
@@ -1413,6 +1423,9 @@ section{
 
 .blog-content{
     padding:28px;
+      display:flex;
+    flex-direction:column;
+    flex:1;
 }
 
 .blog-content span{
@@ -1426,6 +1439,7 @@ section{
     color:var(--dark);
     font-size:24px;
     line-height:1.4;
+    min-height:70px;
 }
 
 .blog-content p{
@@ -1438,6 +1452,7 @@ section{
     text-decoration:none;
     color:var(--secondary);
     font-weight:600;
+     margin-top:auto;
 }
 
 .blog-content a:hover{

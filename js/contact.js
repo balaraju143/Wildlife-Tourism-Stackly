@@ -419,3 +419,27 @@ function clearErrors() {
     );
 
 });
+
+
+
+function toggleDestinationDropdown(){
+
+    document
+    .getElementById("destinationOptions")
+    .classList.toggle("show");
+}
+
+function selectDestination(destination){
+
+    document
+    .getElementById("selectedDestination")
+    .innerHTML = destination;
+
+    document
+    .getElementById("destination")
+    .value = destination;
+
+    document
+    .getElementById("destinationOptions")
+    .classList.remove("show");
+}

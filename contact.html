@@ -42,12 +42,12 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
             <ul class="nav-links">
 
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                  <li><a href="about.html">About</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="safari-packages.html">Packages</a></li>
                 <li><a href="experiences.html">Experiences</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
 
                 <li class="mobile-login">
                     <a href="login.html">Login</a>
@@ -418,50 +418,49 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     <small class="error-message"></small>
                 </div>
 
+                  <div class="custom-select">
 
-                <div class="form-group">
+    <div class="select-box"
+         onclick="toggleDestinationDropdown()">
 
-                    <select id="destination">
+        <span id="selectedDestination">
+            Select Destination Interest
+        </span>
 
-                        <option value="">
+        <i class="fa-solid fa-chevron-down"></i>
 
-                            Select Destination Interest
+    </div>
 
-                        </option>
+    <div class="select-options"
+         id="destinationOptions">
 
-                        <option>
+        <div onclick="selectDestination('Ranthambore')">
+            Ranthambore
+        </div>
 
-                            Ranthambore
+        <div onclick="selectDestination('Jim Corbett')">
+            Jim Corbett
+        </div>
 
-                        </option>
+        <div onclick="selectDestination('Bandipur')">
+            Bandipur
+        </div>
 
-                        <option>
+        <div onclick="selectDestination('Kaziranga')">
+            Kaziranga
+        </div>
 
-                            Jim Corbett
+        <div onclick="selectDestination('Custom Tour')">
+            Custom Tour
+        </div>
 
-                        </option>
+    </div>
 
-                        <option>
+</div>
 
-                            Bandipur
+<input type="hidden" id="destination">
 
-                        </option>
 
-                        <option>
-
-                            Kaziranga
-
-                        </option>
-
-                        <option>
-
-                            Custom Tour
-
-                        </option>
-
-                    </select>
-
-                </div>
 
 
                 <div class="form-group">
@@ -988,6 +987,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                     <li><a href="services.html">Services</a></li>
 
                     <li><a href="contact.html">Contact</a></li>
+                      <li><a href="experiences.html">Experiences</a></li>
 
                 </ul>
 
