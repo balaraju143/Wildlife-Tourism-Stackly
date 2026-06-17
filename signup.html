@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Stackly Wildlife Register</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="css/auth.css">
+
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <div class="signup-container">
+
+            <!-- Left Wildlife Info Card -->
+
+            <div class="fashion-info-card">
+
+                <h1>
+
+                    🐾 Begin Your Wildlife Adventure
+
+                </h1>
+
+                <p>
+
+                    Create your account to unlock unforgettable
+                    safari experiences, personalized journeys,
+                    and exclusive wildlife adventures.
+
+                </p>
+
+                <div class="info-item">
+
+                    <h3>
+
+                        🦁 Jeep Safari Tours
+
+                    </h3>
+
+                    <p>
+
+                        Explore breathtaking landscapes and
+                        encounter majestic wildlife up close.
+
+                    </p>
+
+                </div>
+
+                <div class="info-item">
+
+                    <h3>
+
+                        📸 Wildlife Photography
+
+                    </h3>
+
+                    <p>
+
+                        Capture extraordinary moments guided
+                        by experienced nature experts.
+
+                    </p>
+
+                </div>
+
+                <div class="info-item">
+
+                    <h3>
+
+                        🌿 Eco Experiences
+
+                    </h3>
+
+                    <p>
+
+                        Enjoy sustainable adventures designed
+                        to protect and celebrate nature.
+
+                    </p>
+
+                </div>
+
+                <div class="info-item">
+
+                    <h3>
+
+                        🌙 Night Safari Escapes
+
+                    </h3>
+
+                    <p>
+
+                        Experience the magic of the wilderness
+                        beneath the starlit sky.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Register Card -->
+
+            <div class="auth-card">
+
+                <div class="login-header">
+
+                    <img src="images/orng-logo.webp"
+                         alt="Stackly Logo">
+
+                    <h2>
+
+                        Join The Adventure
+
+                    </h2>
+
+                    <p>
+
+                        Create your account and start
+                        exploring unforgettable wildlife experiences.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Full Name -->
+
+                <input type="text"
+                       id="name"
+                       placeholder="Enter Full Name"
+                       oninput="this.value=this.value.replace(/[^a-zA-Z ]/g,'')">
+
+                <p id="nameError"
+                   class="error-msg"></p>
+
+
+                <!-- Email -->
+
+                <input type="email"
+                       id="signupEmail"
+                       placeholder="Email Address">
+
+                <p id="emailError"
+                   class="error-msg"></p>
+
+
+                <!-- Password -->
+
+                <div class="password-box">
+
+                    <input type="password"
+                           id="signupPassword"
+                           placeholder="Enter Password">
+
+                    <i class="fa-solid fa-eye toggle-icon"
+                       onclick="togglePassword('signupPassword', this)">
+                    </i>
+
+                </div>
+
+                <p id="passwordError"
+                   class="error-msg"></p>
+
+
+                <!-- Confirm Password -->
+
+                <div class="password-box">
+
+                    <input type="password"
+                           id="confirmPassword"
+                           placeholder="Confirm Password">
+
+                    <i class="fa-solid fa-eye toggle-icon"
+                       onclick="togglePassword('confirmPassword', this)">
+                    </i>
+
+                </div>
+
+                <p id="confirmPasswordError"
+                   class="error-msg"></p>
+
+
+                <!-- Role Selection -->
+
+                <div class="custom-select">
+
+                    <div class="select-box"
+                         onclick="toggleSignupRoleDropdown()">
+
+                        <span id="selectedSignupRole">
+
+                            Select Role
+
+                        </span>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <div class="select-options"
+                         id="signupRoleOptions">
+
+                        <div onclick="selectSignupRole('user')">
+
+                            User
+
+                        </div>
+
+                        <div onclick="selectSignupRole('admin')">
+
+                            Admin
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <input type="hidden"
+                       id="signupRole">
+
+                <p id="roleError"
+                   class="error-msg"></p>
+
+
+                <!-- Register Button -->
+
+                <button class="register-btn"
+                        onclick="registerUser()">
+
+                    Create Account
+
+                </button>
+
+
+                <!-- Login Link -->
+
+                <p class="register-link">
+
+                    Already have an account?
+
+                    <a href="login.html">
+
+                        Login
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

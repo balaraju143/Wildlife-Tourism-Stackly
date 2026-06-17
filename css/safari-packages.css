@@ -1,0 +1,1232 @@
+/*=========================================
+            PACKAGES HERO
+=========================================*/
+
+.packages-hero{
+    position: relative;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    padding: 150px 0 120px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #081c15,
+    #0d3327 60%,
+    #124030
+    );
+}
+
+
+/*=========================================
+            HERO LAYOUT
+=========================================*/
+
+.packages-hero .container{
+    display: grid;
+
+    grid-template-columns:
+    1fr 1fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+/*=========================================
+            HERO CONTENT
+=========================================*/
+
+.packages-hero-content{
+    color: #fff;
+
+    animation:
+    heroFadeUp 1s ease;
+}
+
+.hero-badge{
+    display: inline-block;
+
+    padding: 10px 24px;
+
+    border-radius: 50px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border:
+    1px solid rgba(255,255,255,.12);
+
+    color: #FF7A00;
+
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+
+.packages-hero-content h1{
+    font-size: 64px;
+
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+}
+
+.packages-hero-content p{
+    color:
+    rgba(255,255,255,.80);
+
+    line-height: 1.9;
+
+    max-width: 600px;
+
+    margin-bottom: 40px;
+}
+
+
+/*=========================================
+            HERO BUTTONS
+=========================================*/
+
+.hero-buttons{
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+
+/*=========================================
+            PACKAGE CARDS
+=========================================*/
+
+.packages-hero-cards{
+    position: relative;
+
+    min-height: 550px;
+}
+
+
+/* Main Card */
+
+.hero-package-card{
+    position: absolute;
+
+    width: 320px;
+
+    background: #fff;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.18);
+
+    transition: .4s ease;
+}
+
+.hero-package-card:hover{
+    transform:
+    translateY(-15px);
+
+    box-shadow:
+    0 30px 70px rgba(0,0,0,.25);
+}
+
+.hero-package-card img{
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+}
+
+.package-info{
+    padding: 30px;
+}
+
+.package-info h3{
+    color: #081c15;
+
+    margin-bottom: 10px;
+
+    font-size: 28px;
+}
+
+.package-info p{
+    color: #666;
+
+    margin-bottom: 20px;
+}
+
+.price{
+    color: #FF7A00;
+
+    font-size: 28px;
+
+    font-weight: 700;
+}
+
+
+/*=========================================
+            CARD POSITIONS
+=========================================*/
+
+.card-one{
+    top: 0;
+    left: 0;
+
+    animation:
+    floatCard 6s ease-in-out infinite;
+}
+
+.card-two{
+    right: -40px;
+    bottom: 0;
+
+    animation:
+    floatCard 7s ease-in-out infinite;
+}
+
+
+/*=========================================
+            PACKAGE TAGS
+=========================================*/
+
+.package-tag{
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+
+    padding: 8px 18px;
+
+    border-radius: 50px;
+
+    background: #FF7A00;
+
+    color: #fff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    z-index: 2;
+}
+
+.package-tag.luxury{
+    background: #081c15;
+}
+
+
+/*=========================================
+            FLOATING BOOKINGS
+=========================================*/
+
+.floating-package-stat{
+    position: absolute;
+
+    top: 50%;
+
+    left: 45%;
+
+    transform:
+    translate(-50%, -50%);
+
+    background: #fff;
+
+    padding: 25px 35px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.15);
+
+    animation:
+    pulseStat 3s infinite;
+}
+
+.floating-package-stat h4{
+    color: #FF7A00;
+
+    font-size: 36px;
+
+    margin-bottom: 8px;
+}
+
+.floating-package-stat span{
+    color: #666;
+}
+
+
+
+
+/*=========================================
+            SCROLL INDICATOR
+=========================================*/
+
+.packages-scroll{
+    position: absolute;
+
+    left: 50%;
+    bottom: 40px;
+
+    transform:
+    translateX(-50%);
+
+    text-align: center;
+
+    color: #fff;
+}
+
+.packages-scroll span{
+    display: block;
+
+    margin-bottom: 15px;
+
+    font-size: 14px;
+
+    letter-spacing: 2px;
+}
+
+.scroll-line{
+    width: 2px;
+
+    height: 60px;
+
+    background:
+    linear-gradient(
+    transparent,
+    #FF7A00,
+    transparent);
+
+    margin: auto;
+
+    animation:
+    scrollMove 2s infinite;
+}
+
+
+/*=========================================
+            ANIMATIONS
+=========================================*/
+
+@keyframes heroFadeUp{
+
+    from{
+        opacity: 0;
+
+        transform:
+        translateY(50px);
+    }
+
+    to{
+        opacity: 1;
+
+        transform:
+        translateY(0);
+    }
+
+}
+
+@keyframes floatCard{
+
+    0%,100%{
+        transform:
+        translateY(0);
+    }
+
+    50%{
+        transform:
+        translateY(-20px);
+    }
+
+}
+
+@keyframes pulseStat{
+
+    0%,100%{
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+    }
+
+    50%{
+        transform:
+        translate(-50%,-50%)
+        scale(1.05);
+    }
+
+}
+
+@keyframes scrollMove{
+
+    0%{
+        opacity: .2;
+
+        transform:
+        translateY(0);
+    }
+
+    100%{
+        opacity: 1;
+
+        transform:
+        translateY(20px);
+    }
+
+}
+
+
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+    .packages-hero .container{
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .packages-hero-content p{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons{
+        justify-content: center;
+    }
+
+    .packages-hero-cards{
+        min-height: 700px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .packages-hero{
+        padding: 130px 0 100px;
+    }
+
+    .packages-hero-content h1{
+        font-size: 46px;
+    }
+
+    .hero-package-card{
+        width: 280px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .packages-hero-content h1{
+        font-size: 36px;
+    }
+
+    .hero-package-card{
+        position: relative;
+
+        width: 100%;
+
+        margin-bottom: 30px;
+    }
+
+    .card-one,
+    .card-two{
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .floating-package-stat{
+    position: relative;
+
+    top: auto;
+    left: 0;
+
+    transform: none;
+
+    animation: none;
+
+    width: 110px;
+
+    padding: 12px 15px;
+
+    margin-top: 15px;
+    margin-left: 0;
+
+    border-radius: 20px;
+
+    z-index: 2;
+}
+
+.floating-package-stat h4{
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.floating-package-stat span{
+    font-size: 12px;
+}
+
+.packages-hero-cards{
+    min-height: auto;
+}
+
+}
+
+/*=========================================
+        FEATURED PACKAGES
+=========================================*/
+
+.featured-packages{
+    padding: 120px 0;
+    background: #ffffff;
+}
+
+.section-header{
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 80px;
+}
+
+.section-header span{
+    color: #FF7A00;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.section-header h2{
+    color: #081c15;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.section-header p{
+    color: #666;
+    line-height: 1.9;
+}
+
+
+/*=========================================
+        FEATURED PACKAGE CARD
+=========================================*/
+
+.featured-package{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+
+    margin-bottom: 80px;
+
+    opacity: 0;
+    transform: translateY(60px);
+
+    transition:
+    opacity .8s ease,
+    transform .8s ease;
+}
+
+.featured-package.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.featured-package.reverse .featured-package-image{
+    order: 2;
+}
+
+.featured-package.reverse .featured-package-content{
+    order: 1;
+}
+
+
+/*=========================================
+        PACKAGE IMAGE
+=========================================*/
+
+.featured-package-image{
+    overflow: hidden;
+    border-radius: 35px;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.12);
+}
+
+.featured-package-image img{
+    width: 100%;
+    height: 450px;
+
+    object-fit: cover;
+
+    transition: .6s ease;
+}
+
+.featured-package:hover
+.featured-package-image img{
+
+    transform: scale(1.08);
+}
+
+
+/*=========================================
+        PACKAGE CONTENT
+=========================================*/
+
+.featured-package-content{
+    padding: 20px;
+}
+
+.package-label{
+    display: inline-block;
+
+    padding: 10px 22px;
+
+    border-radius: 50px;
+
+    background: #FF7A00;
+
+    color: #fff;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+.package-label.luxury{
+    background: #081c15;
+}
+
+.featured-package-content h3{
+    color: #081c15;
+
+    font-size: 42px;
+
+    margin-bottom: 20px;
+}
+
+.featured-package-content p{
+    color: #666;
+
+    line-height: 1.9;
+
+    margin-bottom: 30px;
+}
+
+
+/*=========================================
+        FEATURES LIST
+=========================================*/
+
+.package-features{
+    list-style: none;
+
+    margin-bottom: 40px;
+}
+
+.package-features li{
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+
+    color: #555;
+}
+
+.package-features i{
+    color: #FF7A00;
+}
+
+
+/*=========================================
+        PACKAGE FOOTER
+=========================================*/
+
+.package-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+}
+
+.package-price{
+    color: #666;
+}
+
+.package-price span{
+    display: block;
+
+    color: #FF7A00;
+
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.package-btn{
+    position: relative;
+
+    overflow: hidden;
+
+    display: inline-block;
+
+    padding: 16px 35px;
+
+    border-radius: 50px;
+
+    background: #081c15;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: .3s ease;
+}
+
+.package-btn:hover{
+    background: #FF7A00;
+
+    transform: translateY(-4px);
+}
+
+
+/*=========================================
+        COMPARISON TABLE
+=========================================*/
+
+.package-comparison{
+    padding: 120px 0;
+
+    background:
+    linear-gradient(
+    135deg,
+    #f8faf9,
+    #ffffff
+    );
+}
+
+.comparison-table{
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    box-shadow:
+    0 15px 50px rgba(0,0,0,.08);
+}
+
+.comparison-row{
+    display: grid;
+
+    grid-template-columns:
+    2fr 1fr 1fr 1fr;
+
+    background: #fff;
+
+    border-bottom:
+    1px solid rgba(0,0,0,.06);
+
+    opacity: 0;
+    transform: translateY(40px);
+
+    transition:
+    opacity .7s ease,
+    transform .7s ease;
+}
+
+.comparison-row.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.comparison-row div{
+    padding: 25px;
+
+    text-align: center;
+
+    color: #555;
+
+    transition: .3s ease;
+}
+
+.comparison-row.heading{
+    background: #081c15;
+}
+
+.comparison-row.heading div{
+    color: #fff;
+
+    font-weight: 700;
+}
+
+.comparison-row:not(.heading):hover div{
+    background: rgba(255,122,0,.06);
+}
+
+.comparison-row div:first-child{
+    font-weight: 600;
+}
+
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+    .featured-package{
+        grid-template-columns: 1fr;
+    }
+
+    .featured-package.reverse
+    .featured-package-image,
+
+    .featured-package.reverse
+    .featured-package-content{
+
+        order: unset;
+    }
+
+    .featured-package-content{
+        text-align: center;
+    }
+
+    .package-footer{
+        justify-content: center;
+    }
+
+    .comparison-row{
+        grid-template-columns:
+        repeat(4,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .featured-packages,
+    .package-comparison{
+        padding: 90px 0;
+    }
+
+    .section-header h2{
+        font-size: 38px;
+    }
+
+    .featured-package-image img{
+        height: 350px;
+    }
+
+    .featured-package-content h3{
+        font-size: 34px;
+    }
+
+    .comparison-row div{
+        padding: 18px 10px;
+
+        font-size: 14px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .section-header h2{
+        font-size: 30px;
+    }
+
+    .featured-package-image img{
+        height: 280px;
+    }
+
+    .featured-package-content h3{
+        font-size: 28px;
+    }
+
+    .package-price span{
+        font-size: 30px;
+    }
+
+    .comparison-table{
+        overflow-x: auto;
+    }
+
+    .comparison-row{
+        min-width: 650px;
+    }
+
+}
+
+/*=========================================
+            WHAT'S INCLUDED
+=========================================*/
+
+.package-includes{
+    padding: 120px 0;
+    background: #ffffff;
+}
+
+.includes-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.include-card{
+    background: #fff;
+    border-radius: 30px;
+    padding: 45px 35px;
+    text-align: center;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+
+    transition: .4s ease;
+
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.include-card.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.include-card:hover{
+    transform: translateY(-12px);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.12);
+}
+
+.include-card i{
+    font-size: 52px;
+
+    color: #FF7A00;
+
+    margin-bottom: 25px;
+
+    transition: .4s ease;
+}
+
+.include-card:hover i{
+    transform: scale(1.15);
+}
+
+.include-card h3{
+    color: #081c15;
+
+    margin-bottom: 15px;
+
+    font-size: 26px;
+}
+
+.include-card p{
+    color: #666;
+
+    line-height: 1.8;
+}
+
+
+/*=========================================
+            TRAVELER REVIEWS
+=========================================*/
+
+.traveler-reviews{
+    padding: 120px 0;
+
+    background:
+    linear-gradient(
+    135deg,
+    #081c15,
+    #0b3d2e
+    );
+}
+
+.traveler-reviews .section-header h2{
+    color: #fff;
+}
+
+.traveler-reviews .section-header span{
+    color: #FF7A00;
+}
+
+.reviews-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 35px;
+}
+
+.review-card{
+    background:
+    rgba(255,255,255,.08);
+
+    backdrop-filter: blur(10px);
+
+    border:
+    1px solid rgba(255,255,255,.10);
+
+    border-radius: 30px;
+
+    padding: 40px 35px;
+
+    color: #fff;
+
+    transition: .4s ease;
+
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.review-card.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.review-card:hover{
+    transform: translateY(-12px);
+
+    background:
+    rgba(255,255,255,.12);
+}
+
+.review-card.featured{
+    transform: scale(1.05);
+}
+
+.review-card.featured:hover{
+    transform:
+    scale(1.05)
+    translateY(-12px);
+}
+
+.stars{
+    color: #FFD700;
+
+    font-size: 24px;
+
+    margin-bottom: 25px;
+}
+
+.review-card p{
+    line-height: 1.9;
+
+    margin-bottom: 25px;
+
+    color:
+    rgba(255,255,255,.88);
+}
+
+.review-card h4{
+    color: #FF7A00;
+}
+
+
+/*=========================================
+            PACKAGES CTA
+=========================================*/
+
+.packages-cta{
+    padding: 120px 0;
+
+    background:
+    linear-gradient(
+    135deg,
+    #f8faf9,
+    #ffffff
+    );
+}
+
+.packages-cta-box{
+    position: relative;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding: 90px 60px;
+
+    border-radius: 40px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #081c15,
+    #0d3327
+    );
+
+    color: #fff;
+
+    box-shadow:
+    0 30px 80px rgba(8,28,21,.15);
+}
+
+.packages-cta-box::before{
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    top: -120px;
+    right: -120px;
+
+    border-radius: 50%;
+
+    background:
+    rgba(255,122,0,.08);
+}
+
+.packages-cta-box span{
+    color: #FF7A00;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+}
+
+.packages-cta-box h2{
+    font-size: 54px;
+
+    margin: 25px 0;
+}
+
+.packages-cta-box p{
+    max-width: 700px;
+
+    margin:
+    0 auto 40px;
+
+    line-height: 1.9;
+
+    color:
+    rgba(255,255,255,.82);
+}
+
+.packages-cta .cta-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+
+/*=========================================
+            ANIMATIONS
+=========================================*/
+
+@keyframes starGlow{
+
+    0%,100%{
+        opacity: 1;
+    }
+
+    50%{
+        opacity: .6;
+    }
+
+}
+
+.stars{
+    animation:
+    starGlow 2s infinite;
+}
+
+
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+    .includes-grid{
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .reviews-grid{
+        grid-template-columns:
+        1fr;
+    }
+
+    .review-card.featured{
+        transform: none;
+    }
+
+    .packages-cta-box h2{
+        font-size: 42px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .package-includes,
+    .traveler-reviews,
+    .packages-cta{
+        padding: 90px 0;
+    }
+
+    .packages-cta-box{
+        padding: 70px 30px;
+    }
+
+    .packages-cta-box h2{
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .includes-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .include-card{
+        padding: 35px 25px;
+    }
+
+    .include-card i{
+        font-size: 42px;
+    }
+
+    .packages-cta-box h2{
+        font-size: 30px;
+    }
+
+    .review-card{
+        padding: 35px 25px;
+    }
+
+}
+
